@@ -26,6 +26,7 @@ const HIDDEN_APPS = [
   { name: 'Loop Pedal', emoji: '🔁', status: 'live', link: 'https://thespectrumtechengine.com/loop-pedal/', hidden: true },
   { name: 'MadraPocalypse', emoji: '🐕', status: 'live', link: 'https://thespectrumtechengine.com/madrapocalypse/',
     apk: 'https://github.com/SpectrumTechEngine/madrapocalypse/releases/latest/download/madrapocalypse.apk', hidden: true },
+  { name: 'AliBaby', emoji: '👶', status: 'live', link: 'https://thespectrumtechengine.com/alibaby/', hidden: true },
 ];
 
 /* ---------------- the app list, straight from the site ---------------- */
