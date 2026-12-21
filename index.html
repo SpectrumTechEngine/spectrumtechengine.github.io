@@ -258,27 +258,27 @@
         </h1>
       </div>
       <div class="actions">
-        <a class="btn" href="#games">See the games</a>
-        <a class="btn btn-glass" href="#helpful">See the helpful apps</a>
+        <a class="btn" href="#helpful">See the helpful apps</a>
+        <a class="btn btn-glass" href="#games">See the games</a>
       </div>
       <a class="spot-link" id="spotlight" hidden></a>
     </div>
   </header>
 
   <main>
-    <section id="games">
-      <div class="wrap">
-        <h2>Games</h2>
-        <p class="intro">Quick to pick up, hard to put down. Best played on your phone.</p>
-        <div class="apps" data-category="game"></div>
-      </div>
-    </section>
-
     <section id="helpful">
       <div class="wrap">
         <h2>Helpful apps</h2>
         <p class="intro">Small tools that make everyday things a bit easier.</p>
         <div class="apps" data-category="helpful"></div>
+      </div>
+    </section>
+
+    <section id="games">
+      <div class="wrap">
+        <h2>Games</h2>
+        <p class="intro">Quick to pick up, hard to put down. Best played on your phone.</p>
+        <div class="apps" data-category="game"></div>
       </div>
     </section>
 
@@ -336,6 +336,15 @@
      ========================================================= */
   const APPS = [
     // GAMES: quick no-commitment games first (Erdint's, Archer Duel, Hospital Trolly), then best first. Ask the owner where each NEW game goes.
+    {
+      name: "Ranger Range",
+      emoji: "🤠",
+      category: "game",
+      status: "live",
+      link: "https://thespectrumtechengine.com/ranger-range/",
+      description: "Ranger training at Dusty Gulch. Cardboard cutouts pop up in the windows: blast the baddies, spare the citizens and watch for Sheriff Buck's tricks. One button, made for a Bluetooth phone clicker.",
+      chips: ["One button", "Clicker, key or tap"]
+    },
     {
       name: "Seagull Strike",
       emoji: "🐦",
