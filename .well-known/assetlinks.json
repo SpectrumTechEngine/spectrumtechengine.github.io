@@ -1,10 +1,26 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.thespectrumtechengine.prescriptionmeditation",
-      "sha256_cert_fingerprints": ["E1:E6:7C:EA:CA:60:A5:7D:99:1B:BB:4D:FD:5E:77:7D:12:5D:1F:D0:D4:2A:84:62:2F:08:BF:F6:22:21:3F:D5"]
+      "sha256_cert_fingerprints": [
+        "E1:E6:7C:EA:CA:60:A5:7D:99:1B:BB:4D:FD:5E:77:7D:12:5D:1F:D0:D4:2A:84:62:2F:08:BF:F6:22:21:3F:D5"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.beanfeasa.app",
+      "sha256_cert_fingerprints": [
+        "20:D2:2C:FB:C8:23:0B:29:7B:69:EF:77:68:00:7B:8F:96:93:FE:82:10:17:6A:33:FA:2F:B6:18:8C:C3:5D:E2"
+      ]
     }
   }
 ]

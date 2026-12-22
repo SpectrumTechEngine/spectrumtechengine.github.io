@@ -11,6 +11,7 @@ const OWNER_ID = { 'erdints-extreme-trucking': 'edunts-extreme-trucking' }; // w
 const GH = 'SpectrumTechEngine';
 // apps whose Android app isn't built by their own public repo's android-apk.yml
 const BUILD_NOTE = {
+  'bean-feasa': 'Its Android app was made with PWABuilder and uploaded to Releases by hand.',
   'prescription-meditation': 'Its Android app is on the website, not in GitHub Releases.',
   'hells-kitchen': 'Its Android app is built on the PC (daily-zoom\\build.ps1) and uploaded to Releases by hand.',
 };
@@ -19,7 +20,8 @@ const HIDDEN_APPS = [
   { name: 'Plate Pal', emoji: '🍽️', status: 'live', link: 'https://thespectrumtechengine.com/plate-pal/',
     apk: 'https://github.com/SpectrumTechEngine/plate-pal/releases/latest/download/plate-pal.apk', hidden: true },
   { name: 'Due Date', emoji: '🍼', status: 'live', link: 'https://thespectrumtechengine.com/due-date/', hidden: true },
-  { name: 'Bean Feasa', emoji: '🔥', status: 'live', link: 'https://thespectrumtechengine.com/bean-feasa/', hidden: true },
+  { name: 'Kitchen Sync: To the Minute', emoji: '⏱️', status: 'live', link: 'https://thespectrumtechengine.com/kitchen-sync/',
+    apk: 'https://thespectrumtechengine.com/kitchen-sync/kitchen-sync.apk', hidden: true },
   { name: 'Hells Kitchen', emoji: '🌅', status: 'live', link: 'https://thespectrumtechengine.com/hells-kitchen/',
     apk: 'https://github.com/SpectrumTechEngine/hells-kitchen/releases/latest/download/hells-kitchen.apk', hidden: true },
   { name: 'Laptop Cam', emoji: '📹', status: 'live', link: 'https://thespectrumtechengine.com/laptop-cam/', hidden: true },
